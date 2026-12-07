@@ -1,0 +1,10 @@
+{
+  "name": "scope-receipt",
+  "version": "0.1.0",
+  "description": "Turn an original ask and a pasted unified diff into a Markdown receipt that shows which asks the diff covers, which are missing or unknown, and which changed files no ask explains. Instruction-only: no scripts, hooks, servers or network calls.",
+  "author": {
+    "name": "Kevin Kevin Thomas"
+  },
+  "license": "MIT",
+  "keywords": ["code-review", "diff", "scope", "coding-agents", "receipt"]
+}
